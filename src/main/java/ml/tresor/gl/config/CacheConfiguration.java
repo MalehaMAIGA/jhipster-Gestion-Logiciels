@@ -44,6 +44,18 @@ public class CacheConfiguration {
             createCache(cm, ml.tresor.gl.domain.User.class.getName());
             createCache(cm, ml.tresor.gl.domain.Authority.class.getName());
             createCache(cm, ml.tresor.gl.domain.User.class.getName() + ".authorities");
+            createCache(cm, ml.tresor.gl.domain.Region.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Country.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Location.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Department.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Department.class.getName() + ".employees");
+            createCache(cm, ml.tresor.gl.domain.Task.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Task.class.getName() + ".jobs");
+            createCache(cm, ml.tresor.gl.domain.Employee.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Employee.class.getName() + ".jobs");
+            createCache(cm, ml.tresor.gl.domain.Job.class.getName());
+            createCache(cm, ml.tresor.gl.domain.Job.class.getName() + ".tasks");
+            createCache(cm, ml.tresor.gl.domain.JobHistory.class.getName());
             // jhipster-needle-ehcache-add-entry
         };
     }
